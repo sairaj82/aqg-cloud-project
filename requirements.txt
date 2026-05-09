@@ -1,0 +1,11 @@
+flask
+flask-cors
+transformers
+torch
+sentencepiece
+nltk
+pypdf
+reportlab
+pdfplumber
+pymupdf
+matplotlib
